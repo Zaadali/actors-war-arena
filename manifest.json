@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "ACTORS WAR ARENA",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Actors War Arena",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "Actor elimination arena game with voice commentary"
+}
