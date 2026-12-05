@@ -1,12 +1,22 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
   "name": "ACTORS WAR ARENA",
-  "orientation": "any",
-  "scope": "/",
   "short_name": "Actors War Arena",
-  "start_url": "/",
-  "theme_color": "#ffffff",
-  "description": "Actor elimination arena game with voice commentary"
+  "description": "Actor elimination arena game with voice commentary",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
