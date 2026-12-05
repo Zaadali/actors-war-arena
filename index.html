@@ -5571,6 +5571,14 @@
       }
       window.addEventListener("load", startArena);
     })();
+  </script><script>
+  document.addEventListener("pointerdown", function () {
+    const el = document.documentElement;
+    if (!document.fullscreenElement && el.requestFullscreen) {
+      el.requestFullscreen().catch(() => {});
+    }
+  }, { once: true });
   </script>
+  
 </body>
 </html>
